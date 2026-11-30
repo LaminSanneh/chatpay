@@ -1,0 +1,2 @@
+41|order.paid|700|e2e-order-4711|3|AMQPConnectionClosedException: Broken pipe or closed connection
+42|store.closed|40|cid-42|1|AMQPIOException: connection refused
